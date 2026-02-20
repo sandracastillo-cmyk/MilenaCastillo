@@ -8,6 +8,8 @@ public class Main {
         // to see how IntelliJ IDEA suggests fixing it.
         System.out.println("Hello and welcome! Milena ");
 
+        System.out.println("Nueva version");
+
         int numero = 666;
         String nombre = "Milena";
         char sexo ='F';
